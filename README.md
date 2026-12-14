@@ -10,6 +10,20 @@ I'm a Mechatronics Engineering graduate and registered Graduate Engineer (Board 
 - **Robotics:** vision-guided pick-and-place system (95%+ pick accuracy); TurtleBot3 SLAM and autonomous navigation with ROS 2
 - **Applied computer vision:** plant disease classification with a fine-tuned Swin Transformer (94% accuracy)
 
+### Featured projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| [Hyperparameter search strategies](https://github.com/jamalayman3/hyperparameter-search-strategies) | Benchmark of grid, random, GA, DE and PSO tuning with paired-seed statistics and NSGA-II | Python, scikit-learn, XGBoost, pytest |
+| [Drug review sentiment](https://github.com/jamalayman3/drug-review-sentiment) | Text classifier on 215k reviews with a data-leakage study; [live demo](https://jamalayman-drug-review-sentiment.static.hf.space) | scikit-learn, Streamlit, JavaScript |
+| [Medical spelling corrector](https://github.com/jamalayman3/medical-spelling-corrector) | Noisy-channel corrector, 96.6% top-1 accuracy on real misspellings | NLP, n-gram LMs, Tkinter |
+| [Verita: Propaganda Mirror](https://github.com/jamalayman3/verita-propaganda-mirror) | LLM chatbot that teaches people to spot persuasion techniques | LLM APIs, Streamlit, Docker |
+| [Bowl pick-and-place vision](https://github.com/jamalayman3/bowl-pick-and-place-vision) | YOLOv8 + ZED camera system driving a cobot over Modbus TCP (95%+ pick accuracy) | YOLOv8, OpenCV, Modbus |
+| [Hotel booking cancellation](https://github.com/jamalayman3/hotel-booking-cancellation-prediction) | XGBoost / Random Forest / Logistic Regression with SMOTE and SHAP (ROC-AUC 0.947) | XGBoost, SHAP |
+| [Fruit ripeness detection](https://github.com/jamalayman3/fruit-ripeness-detection) | YOLOv8 vs classical HSV segmentation | YOLOv8, OpenCV |
+| [Dress code identification](https://github.com/jamalayman3/dress-code-identification-matlab) | Image processing + ML classifiers in a MATLAB app | MATLAB |
+| [Fuzzy car deal rater](https://github.com/jamalayman3/fuzzy-car-deal-rater) | Hierarchical Mamdani fuzzy system with 96 rules | Python, scikit-fuzzy |
+
 ### Technical skills
 
 | Area | Tools |
