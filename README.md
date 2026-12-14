@@ -20,9 +20,12 @@ I'm a Mechatronics Engineering graduate and registered Graduate Engineer (Board 
 | [Verita: Propaganda Mirror](https://github.com/jamalayman3/verita-propaganda-mirror) | LLM chatbot that teaches people to spot persuasion techniques | LLM APIs, Streamlit, Docker |
 | [Bowl pick-and-place vision](https://github.com/jamalayman3/bowl-pick-and-place-vision) | YOLOv8 + ZED camera system driving a cobot over Modbus TCP (95%+ pick accuracy) | YOLOv8, OpenCV, Modbus |
 | [Hotel booking cancellation](https://github.com/jamalayman3/hotel-booking-cancellation-prediction) | XGBoost / Random Forest / Logistic Regression with SMOTE and SHAP (ROC-AUC 0.947) | XGBoost, SHAP |
+| [Robotics: TurtleBot3 + ABB IRB 120](https://github.com/jamalayman3/robotics-turtlebot3-abb-irb120) | ROS 2 factory robot with SLAM, Nav2 and LiDAR perception; robot-arm kinematics analysis | ROS 2, Nav2, Gazebo |
 | [Fruit ripeness detection](https://github.com/jamalayman3/fruit-ripeness-detection) | YOLOv8 vs classical HSV segmentation | YOLOv8, OpenCV |
 | [Dress code identification](https://github.com/jamalayman3/dress-code-identification-matlab) | Image processing + ML classifiers in a MATLAB app | MATLAB |
 | [Fuzzy car deal rater](https://github.com/jamalayman3/fuzzy-car-deal-rater) | Hierarchical Mamdani fuzzy system with 96 rules | Python, scikit-fuzzy |
+| [Speech enhancement](https://github.com/jamalayman3/speech-enhancement-matlab) | Noisy-speech cleaning with FFT analysis and IIR filters | MATLAB DSP |
+| [Omron PLC conveyor](https://github.com/jamalayman3/omron-plc-conveyor) | Ladder-logic conveyor control with an HMI | Omron CX-Programmer |
 
 ### Technical skills
 
